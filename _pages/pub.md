@@ -6,7 +6,7 @@ AI for Molecular Design & Discovery
 </div>
 
 - <span style="color:#F29F58;">[ICLR 2027]</span> 
-  [OmniMorph: A Channel-Adaptive Unified Generative Model for Cell Painting]  
+  OmniMorph: A Channel-Adaptive Unified Generative Model for Cell Painting  
   Yunze Liu, Qijin Yin, Zewen Chen, lianzheng Diao, Sheng Yin, Yiming Huang, haiguang Liu, **<span style="color:#120A8F;">Yiheng Zhu\*</span>**
 
 - <span style="color:#F29F58;">[ICLR 2027]</span> 
