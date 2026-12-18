@@ -5,6 +5,15 @@ The full list can be accessed on <a href="https://scholar.google.com/citations?u
 AI for Molecular Design & Discovery
 </div>
 
+- <span style="color:#F29F58;">[ICLR 2027]</span> 
+  [OmniMorph: A Channel-Adaptive Unified Generative Model for Cell Painting]  
+  Yunze Liu, Qijin Yin, Zewen Chen, lianzheng Diao, Sheng Yin, Yiming Huang, haiguang Liu, **<span style="color:#120A8F;">Yiheng Zhu\*</span>**
+
+- <span style="color:#F29F58;">[ICLR 2027]</span> 
+  [IgGM2: An All-Atom Foundation Model for Adaptive Immune Receptor Design](https://www.biorxiv.org/content/10.64898/2026.07.09.737510v1.abstract)  
+  Jian Ma, Fandi Wu, Lin Yao, Jing Gao, Rubo Wang, Qifeng Li, Nianzu Yang, Songlin Jiang, Dawei Huang, Xiaoyong Pan, **<span style="color:#120A8F;">Yiheng Zhu\*</span>**, Tingjun Hou\*, Jianhua Yao\*, Junchi Yan\*
+
+
 - <span style="color:#F29F58;">[NeurIPS 2026]</span> 
   [BridgeDock: Taming Generative Co-Folding Prior for Molecular Docking with Diffusion Bridge](https://arxiv.org/abs/2611.00795)  
   Shikun Feng, Zipeng Yang, Qiuyi Li, Mingze Yin, Xiaoyuan Zhang, Tingjun Hou, **<span style="color:#120A8F;">Yiheng Zhu\*</span>**
